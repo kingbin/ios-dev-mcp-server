@@ -1,0 +1,37 @@
+{
+  "name": "ios-simulator-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for iOS Simulator development via xcrun simctl — device lifecycle, app management, screen interaction, testing helpers, logs, media, and keychain tools.",
+  "type": "module",
+  "main": "./build/index.js",
+  "bin": {
+    "ios-simulator-mcp-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepare": "npm run build",
+    "start": "node build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "ios",
+    "simulator",
+    "simctl",
+    "xcode",
+    "development"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.24.3",
+    "zod-to-json-schema": "^3.24.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
